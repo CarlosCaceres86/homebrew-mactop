@@ -1,6 +1,6 @@
 cask "mactop-desk" do
-  version "0.1.13,beta.1"
-  sha256 "a80cad212ebf3e37c8c52becba7ee643ef2beb66de8c89a4f783ecc76459444a"
+  version "0.1.14,beta.1"
+  sha256 "d5c3e2e0e662cd65dfe0bf4ad087570c22d0e10dc5337c5d64332bbb61b8ff72"
 
   url "https://github.com/CarlosCaceres86/MacTop/releases/download/v#{version.csv.first}-#{version.csv.second}/" \
       "MacTop-#{version.csv.first}-universal.zip"
